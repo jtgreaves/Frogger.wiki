@@ -1,3 +1,5 @@
+_currently unsure of timings due to elaborative coding patterns, priorities shown in no particular order_
+
 10 - Regions
 10 - Player
 10 - Entities
